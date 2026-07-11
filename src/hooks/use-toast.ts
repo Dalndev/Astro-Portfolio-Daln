@@ -1,8 +1,8 @@
 import React from "react";
 import { create } from "zustand";
 import { devtools } from "zustand/middleware";
-import type { ToastProps } from "@ui/components/toast/toast";
-import type { ToastActionElement } from "@ui/components/toast/toast-action";
+import type { ToastProps } from "@/components/ui/toast";
+import type { ToastActionElement } from "@/components/ui/toast";
 
 type ToasterToast = ToastProps & {
   id            : string;
@@ -24,10 +24,11 @@ type ToasterAction = {
   removeToast       : (toastId?: ToasterToast["id"]) => void;
 }
 
-let count                     = 0;
 const TOAST_LIMIT             = 1;
 const TOAST_REMOVE_DELAY      = 5000;
 const toastTimeouts           = new Map<string, ReturnType<typeof setTimeout>>();
+
+let count                     = 0;
 
 const useToastStore = create<ToasterState & ToasterAction>()(devtools((set) => ({
   toasts        : new Array<ToasterToast>(),
