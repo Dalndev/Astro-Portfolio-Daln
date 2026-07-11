@@ -1,9 +1,9 @@
 ---
-import { Avatar } from "@ui/components/avatar/avatar";
-import { Badge } from "@ui/components/badge/badge";
-import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@ui/components/card/card";
-import { parseRecord } from "@utils/common";
-import type { Repository } from "@ui/home/api/github/types/Repository.type";
+import type { Repository } from "@/api/types/Repository.type";
+import { Avatar } from "@/components/ui/avatar";
+import { Badge } from "@/components/ui/badge";
+import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
+import { parseRecord } from "@/utils/common";
 
 interface Props {
   repos: Record<string, Repository>;

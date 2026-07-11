@@ -1,10 +1,10 @@
 ---
 import { Github, Linkedin, Twitter } from "lucide-react"
-import { Button } from "@ui/components/button/button"
-import { MailSender } from "@ui/home/mail-sender-modal/mail-sender";
-import Commits from "@ui/home/Commits.astro";
-import fetchGithubCommits from "@ui/home/api/github/fetchGithubCommits";
-import Projects from "./Projects.astro";
+import { Button } from "@/components/ui/button"
+import { MailSender } from "@/ui/home/components/mail-sender";
+import Commits from "@/ui/home/Commits.astro";
+import fetchGithubCommits from "@/api/github/fetchGithubCommits";
+import Projects from "@/ui/home/Projects.astro";
 
 const { repos, commits } = await fetchGithubCommits();
 

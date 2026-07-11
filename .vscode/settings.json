@@ -1,9 +1,16 @@
 {
   "cSpell.words": [
+    "cloudflare",
     "Codev",
+    "daln",
     "Daln",
+    "Dalndev",
+    "github",
+    "Github",
     "luxon",
     "Sidenav",
+    "tsconfigs",
     "woodsmoke"
-  ]
+  ],
+  "js/ts.experimental.useTsgo": true
 }
