@@ -7,20 +7,21 @@
     "start": "astro dev",
     "build": "astro check && astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "storybook": "storybook dev",
+    "build-storybook": "storybook build"
   },
   "dependencies": {
-    "@astrojs/check": "0.9.9",
-    "@astrojs/cloudflare": "^14.1.2",
-    "@astrojs/react": "6.0.1",
+    "@astrojs/check": "0.9.10",
+    "@astrojs/cloudflare": "^14.2.5",
     "@astrojs/tailwind": "6.0.2",
-    "@astrojs/ts-plugin": "^1.10.10",
+    "@astrojs/ts-plugin": "^1.10.11",
     "@radix-ui/react-avatar": "^1.1.2",
     "@radix-ui/react-dialog": "^1.1.6",
     "@radix-ui/react-slot": "^1.1.2",
     "@radix-ui/react-toast": "^1.2.6",
     "@tailwindcss/aspect-ratio": "^0.4.2",
-    "astro": "7.0.7",
+    "astro": "7.2.8",
     "axios": "^1.7.9",
     "axios-cache-interceptor": "^1.6.2",
     "class-variance-authority": "^0.7.0",
@@ -30,8 +31,6 @@
     "luxon": "^3.5.0",
     "motion": "^11.15.0",
     "mustache": "^4.2.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
     "react-hook-form": "^7.54.2",
     "resend": "^4.1.2",
     "swr": "^2.3.0",
@@ -42,11 +41,18 @@
     "zustand": "^5.0.3"
   },
   "devDependencies": {
+    "@astrojs/react": "6.0.4",
+    "@storybook-astro/framework": "^1.10.0",
+    "@storybook/builder-vite": "^10.5.10",
+    "@storybook/react": "^10.5.10",
     "@types/aos": "^3.0.7",
     "@types/luxon": "^3.4.2",
     "@types/mustache": "^4.2.5",
     "@types/react": "^19.0.2",
     "@types/react-dom": "^19.0.2",
+    "@vitejs/plugin-react": "^6.1.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
     "wrangler": "^4.110.0"
   },
   "pnpm": {
@@ -56,5 +62,5 @@
       }
     }
   },
-  "packageManager": "pnpm@11.12.0+sha512.820a6fbd0d9f04c226638002aead1e45340a9139dd5dc077c1d83ef44aa2481c8eb6637b4c9aa696a3c7e35ba818e49cf27213e5f2b91138d09b7a3e26e898ba"
+  "packageManager": "pnpm@11.24.0+sha512.bd27e345e976dcb0be0b7a1228217b049a817e21b1f355c90dbe7dc46671895a8bc1e6d06c24554505ea93ea0b45f489a27ec1bfbc8de6a9659fca0f16fa0000"
 }
