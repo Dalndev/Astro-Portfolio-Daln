@@ -1,0 +1,92 @@
+{
+  "_client-D0M1q3bU.js": {
+    "file": "_astro/client-D0M1q3bU.js",
+    "name": "client",
+    "imports": [
+      "_react-BZJXY1be.js",
+      "_rolldown-runtime-DkW27tQK.js"
+    ]
+  },
+  "_preload-helper-wdlQj8DP.js": {
+    "file": "_astro/preload-helper-wdlQj8DP.js",
+    "name": "preload-helper",
+    "imports": [
+      "_rolldown-runtime-DkW27tQK.js"
+    ]
+  },
+  "_react-BZJXY1be.js": {
+    "file": "_astro/react-BZJXY1be.js",
+    "name": "react",
+    "imports": [
+      "_rolldown-runtime-DkW27tQK.js"
+    ]
+  },
+  "_rolldown-runtime-DkW27tQK.js": {
+    "file": "_astro/rolldown-runtime-DkW27tQK.js",
+    "name": "rolldown-runtime"
+  },
+  "iframe.html": {
+    "file": "_astro/iframe-F3qnfVtC.js",
+    "name": "iframe",
+    "src": "iframe.html",
+    "isEntry": true,
+    "imports": [
+      "_react-BZJXY1be.js",
+      "_preload-helper-wdlQj8DP.js",
+      "_rolldown-runtime-DkW27tQK.js"
+    ],
+    "dynamicImports": [
+      "node_modules/.pnpm/@storybook+react-dom-shim@10.5.10_@types+react-dom@19.2.5_@types+react@19.2.18__@types+_eb6028d2018dba631a71d8a008027ffc/node_modules/@storybook/react-dom-shim/dist/react-18.js"
+    ]
+  },
+  "node_modules/.pnpm/@storybook+react-dom-shim@10.5.10_@types+react-dom@19.2.5_@types+react@19.2.18__@types+_eb6028d2018dba631a71d8a008027ffc/node_modules/@storybook/react-dom-shim/dist/react-18.js": {
+    "file": "_astro/react-18-xw1Clzp8.js",
+    "name": "react-18",
+    "src": "node_modules/.pnpm/@storybook+react-dom-shim@10.5.10_@types+react-dom@19.2.5_@types+react@19.2.18__@types+_eb6028d2018dba631a71d8a008027ffc/node_modules/@storybook/react-dom-shim/dist/react-18.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-BZJXY1be.js",
+      "_client-D0M1q3bU.js",
+      "_rolldown-runtime-DkW27tQK.js"
+    ]
+  },
+  "node_modules/.pnpm/storybook@10.5.10_@types+react@19.2.18_prettier@3.9.6_react@19.2.8/node_modules/storybook/dist/mocking-utils/mocker-runtime.js": {
+    "file": "vite-inject-mocker-entry.js",
+    "name": "mocker-runtime",
+    "src": "node_modules/.pnpm/storybook@10.5.10_@types+react@19.2.18_prettier@3.9.6_react@19.2.8/node_modules/storybook/dist/mocking-utils/mocker-runtime.js",
+    "isEntry": true,
+    "imports": [
+      "_preload-helper-wdlQj8DP.js",
+      "_rolldown-runtime-DkW27tQK.js"
+    ]
+  },
+  "virtual:astro-static-module/%40astrojs%2Freact%2Fclient.js": {
+    "file": "_astro/react/client_js-43e45681-B5UgSWwI.js",
+    "name": "react/client_js-43e45681",
+    "src": "virtual:astro-static-module/%40astrojs%2Freact%2Fclient.js",
+    "isEntry": true,
+    "imports": [
+      "_react-BZJXY1be.js",
+      "_client-D0M1q3bU.js",
+      "_rolldown-runtime-DkW27tQK.js"
+    ]
+  },
+  "virtual:astro-static-module/astro%3Ascripts%2Fbefore-hydration.js": {
+    "file": "_astro/astro_scripts/before-hydration_js-37665b80-DNQGU5up.js",
+    "name": "astro_scripts/before-hydration_js-37665b80",
+    "src": "virtual:astro-static-module/astro%3Ascripts%2Fbefore-hydration.js",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-DkW27tQK.js"
+    ]
+  },
+  "virtual:astro-static-module/astro%3Ascripts%2Fpage.js": {
+    "file": "_astro/astro_scripts/page_js-c45b4fb8-DNQGU5up.js",
+    "name": "astro_scripts/page_js-c45b4fb8",
+    "src": "virtual:astro-static-module/astro%3Ascripts%2Fpage.js",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-DkW27tQK.js"
+    ]
+  }
+}

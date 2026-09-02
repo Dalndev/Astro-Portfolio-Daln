@@ -1,26 +1,26 @@
 // @ts-check
-import { defineConfig } from 'astro/config';
+import { defineConfig } from "astro/config";
 
-import tailwind from '@astrojs/tailwind';
-import react from '@astrojs/react';
-import cloudflare from '@astrojs/cloudflare';
+import tailwind from "@astrojs/tailwind";
+import react from "@astrojs/react";
+import cloudflare from "@astrojs/cloudflare";
 
 // https://astro.build/config
 export default defineConfig({
   integrations: [tailwind(), react()],
   output: "server",
-  adapter: cloudflare({
-    imageService: "passthrough"
-  }),
+  // adapter: cloudflare({
+  //  imageService: "passthrough"
+  // }),
   build: {
-    format: "file"
+    format: "file",
   },
   vite: {
     resolve: {
       // @ts-ignore
       alias: import.meta.env.PROD && {
-        "react-dom/server": "react-dom/server.edge"
-      }
-    }
-  }
+        "react-dom/server": "react-dom/server.edge",
+      },
+    },
+  },
 });
